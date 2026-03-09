@@ -1,0 +1,38 @@
+{
+  "name": "lms-platform-complete",
+  "version": "1.0.0",
+  "description": "Complete Learning Management System with Backend, Payments, and Certificates",
+  "main": "backend/server.js",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install",
+    "start": "cd backend && npm start",
+    "dev": "cd backend && npm run dev",
+    "seed": "cd backend && npm run seed",
+    "setup": "npm install && cd backend && npm install && copy .env.example backend\\.env"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "keywords": [
+    "lms",
+    "learning-management-system",
+    "e-learning",
+    "education",
+    "online-courses",
+    "nodejs",
+    "express",
+    "mongodb",
+    "stripe"
+  ],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": ""
+  },
+  "homepage": "",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}

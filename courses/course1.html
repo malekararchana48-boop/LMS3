@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development Course - LMS Platform</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Web Development Bootcamp</h1>
+    <nav>
+        <a href="../dashboard.html">Dashboard</a>
+        <a href="../index.html">Home</a>
+        <a href="#" onclick="logout()">Logout</a>
+    </nav>
+</header>
+
+<main class="course-content">
+    <aside class="course-sidebar">
+        <h3>Course Content</h3>
+        <ul class="lesson-list">
+            <li class="lesson active">
+                <span class="lesson-number">Lesson 1</span>
+                <span class="lesson-title">HTML Basics</span>
+                <span class="lesson-status completed">✓</span>
+            </li>
+            <li class="lesson">
+                <span class="lesson-number">Lesson 2</span>
+                <span class="lesson-title">CSS Fundamentals</span>
+                <span class="lesson-status">●</span>
+            </li>
+            <li class="lesson">
+                <span class="lesson-number">Lesson 3</span>
+                <span class="lesson-title">JavaScript Essentials</span>
+                <span class="lesson-status">●</span>
+            </li>
+            <li class="lesson">
+                <span class="lesson-number">Lesson 4</span>
+                <span class="lesson-title">Responsive Design</span>
+                <span class="lesson-status">●</span>
+            </li>
+            <li class="lesson">
+                <span class="lesson-number">Lesson 5</span>
+                <span class="lesson-title">Final Project</span>
+                <span class="lesson-status">●</span>
+            </li>
+        </ul>
+
+        <div class="course-resources">
+            <h4>Resources</h4>
+            <a href="#" class="resource-link" onclick="alert('PDF download started!')">📄 Course Notes (PDF)</a>
+            <a href="#" class="resource-link" onclick="alert('Source code downloaded!')">💻 Source Code (ZIP)</a>
+            <a href="#" class="resource-link" onclick="alert('Cheat sheet downloaded!')">📋 HTML Cheat Sheet</a>
+        </div>
+    </aside>
+
+    <section class="course-main">
+        <div class="video-player">
+            <iframe width="100%" height="500" 
+                src="https://www.youtube.com/embed/UB1O30fR-EE" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <div class="lesson-content">
+            <h2>Lesson 1: HTML Basics</h2>
+            
+            <div class="lesson-tabs">
+                <button class="tab-btn active" onclick="showTab('overview')">Overview</button>
+                <button class="tab-btn" onclick="showTab('quiz')">Quiz</button>
+                <button class="tab-btn" onclick="showTab('discussion')">Discussion</button>
+            </div>
+
+            <div id="overview" class="tab-content active">
+                <h3>What You'll Learn</h3>
+                <ul>
+                    <li>Understanding HTML structure and elements</li>
+                    <li>Creating semantic HTML documents</li>
+                    <li>Working with text, links, and images</li>
+                    <li>Building forms and tables</li>
+                </ul>
+
+                <h3>Lesson Objectives</h3>
+                <p>By the end of this lesson, you'll be able to create a basic HTML page with proper structure, add content using appropriate tags, and understand the importance of semantic HTML.</p>
+
+                <button class="btn-primary" onclick="markComplete()">Mark as Complete</button>
+            </div>
+
+            <div id="quiz" class="tab-content">
+                <h3>Quick Quiz: HTML Basics</h3>
+                <form id="quizForm">
+                    <div class="quiz-question">
+                        <p>1. What does HTML stand for?</p>
+                        <label><input type="radio" name="q1" value="a"> Hyper Text Markup Language</label>
+                        <label><input type="radio" name="q1" value="b"> High Tech Modern Language</label>
+                        <label><input type="radio" name="q1" value="c"> Hyper Transfer Markup Language</label>
+                    </div>
+
+                    <div class="quiz-question">
+                        <p>2. Which tag is used for the largest heading?</p>
+                        <label><input type="radio" name="q2" value="a"> &lt;heading&gt;</label>
+                        <label><input type="radio" name="q2" value="b"> &lt;h1&gt;</label>
+                        <label><input type="radio" name="q2" value="c"> &lt;header&gt;</label>
+                    </div>
+
+                    <div class="quiz-question">
+                        <p>3. Which attribute is used to create a hyperlink?</p>
+                        <label><input type="radio" name="q3" value="a"> src</label>
+                        <label><input type="radio" name="q3" value="b"> link</label>
+                        <label><input type="radio" name="q3" value="c"> href</label>
+                    </div>
+
+                    <button type="button" class="btn-primary" onclick="submitQuiz()">Submit Quiz</button>
+                </form>
+                <div id="quizResult"></div>
+            </div>
+
+            <div id="discussion" class="tab-content">
+                <h3>Discussion Forum</h3>
+                <div class="discussion-post">
+                    <strong>Student Question:</strong>
+                    <p>Can someone explain the difference between &lt;div&gt; and &lt;span&gt;?</p>
+                    <em>- Posted by John on March 5, 2026</em>
+                </div>
+                
+                <div class="discussion-reply">
+                    <strong>Answer:</strong>
+                    <p>&lt;div&gt; is a block-level element while &lt;span&gt; is inline. Use &lt;div&gt; for layout sections and &lt;span&gt; for styling small pieces of text.</p>
+                    <em>- Posted by Instructor on March 6, 2026</em>
+                </div>
+
+                <textarea placeholder="Add your comment or question..." rows="4" style="width: 100%; margin-top: 20px;"></textarea>
+                <button class="btn-primary" style="margin-top: 10px;" onclick="alert('Comment posted!')">Post Comment</button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 My LMS Platform. All rights reserved.</p>
+</footer>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

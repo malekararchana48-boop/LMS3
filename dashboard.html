@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - LMS Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Student Dashboard</h1>
+    <nav>
+        <span id="userEmail">Welcome, Student!</span>
+        <a href="index.html">Home</a>
+        <a href="#" onclick="logout()">Logout</a>
+    </nav>
+</header>
+
+<main class="dashboard">
+    <section class="dashboard-stats">
+        <div class="stat-card">
+            <h3>5</h3>
+            <p>Enrolled Courses</p>
+        </div>
+        <div class="stat-card">
+            <h3>3</h3>
+            <p>Courses Completed</p>
+        </div>
+        <div class="stat-card">
+            <h3>12</h3>
+            <p>Hours Learned</p>
+        </div>
+        <div class="stat-card">
+            <h3>85%</h3>
+            <p>Average Progress</p>
+        </div>
+    </section>
+
+    <section class="my-courses">
+        <h2>My Enrolled Courses</h2>
+        
+        <div class="course-grid">
+            <div class="course-card">
+                <div class="course-header">
+                    <h3>Web Development</h3>
+                    <span class="progress-badge">75% Complete</span>
+                </div>
+                <p>Learn HTML, CSS, JavaScript and modern web development techniques</p>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 75%"></div>
+                </div>
+                <button onclick="window.location='courses/course1.html'">Continue Learning</button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-header">
+                    <h3>Python Programming</h3>
+                    <span class="progress-badge">45% Complete</span>
+                </div>
+                <p>From basics to advanced Python programming concepts</p>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 45%"></div>
+                </div>
+                <button onclick="alert('Course content coming soon!')">Continue Learning</button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-header">
+                    <h3>Machine Learning</h3>
+                    <span class="progress-badge">20% Complete</span>
+                </div>
+                <p>Build intelligent systems with AI and ML</p>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 20%"></div>
+                </div>
+                <button onclick="alert('Course content coming soon!')">Continue Learning</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="achievements">
+        <h2>Recent Achievements</h2>
+        <div class="achievement-grid">
+            <div class="achievement">
+                <span class="achievement-icon">🏆</span>
+                <p>First Course Completed</p>
+            </div>
+            <div class="achievement">
+                <span class="achievement-icon">⭐</span>
+                <p>Quiz Master</p>
+            </div>
+            <div class="achievement">
+                <span class="achievement-icon">🎯</span>
+                <p>7 Day Streak</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 My LMS Platform. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

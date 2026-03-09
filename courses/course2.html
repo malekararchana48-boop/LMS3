@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Programming - LMS Platform</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Python Programming Bootcamp</h1>
+    <nav>
+        <a href="../dashboard.html">Dashboard</a>
+        <a href="../index.html">Home</a>
+        <a href="#" onclick="logout()">Logout</a>
+    </nav>
+</header>
+
+<main class="course-content">
+    <aside class="course-sidebar">
+        <h3>Course Content</h3>
+        <ul class="lesson-list">
+            <li class="lesson active">
+                <span class="lesson-number">Lesson 1</span>
+                <span class="lesson-title">Python Basics</span>
+                <span class="lesson-status completed">✓</span>
+            </li>
+            <li class="lesson">
+                <span class="lesson-number">Lesson 2</span>
+                <span class="lesson-title">Data Structures</span>
+                <span class="lesson-status">●</span>
+            </li>
+            <li class="lesson">
+                <span class="lesson-number">Lesson 3</span>
+                <span class="lesson-title">Functions & Modules</span>
+                <span class="lesson-status">●</span>
+            </li>
+            <li class="lesson">
+                <span class="lesson-number">Lesson 4</span>
+                <span class="lesson-title">Object-Oriented Programming</span>
+                <span class="lesson-status">●</span>
+            </li>
+            <li class="lesson">
+                <span class="lesson-number">Lesson 5</span>
+                <span class="lesson-title">File Handling</span>
+                <span class="lesson-status">●</span>
+            </li>
+        </ul>
+
+        <div class="course-resources">
+            <h4>Resources</h4>
+            <a href="#" class="resource-link" onclick="alert('PDF download started!')">📄 Python Cheat Sheet</a>
+            <a href="#" class="resource-link" onclick="alert('Source code downloaded!')">💻 Exercise Files (ZIP)</a>
+            <a href="#" class="resource-link" onclick="alert('Guide downloaded!')">📖 Python Best Practices Guide</a>
+        </div>
+    </aside>
+
+    <section class="course-main">
+        <div class="video-player">
+            <iframe width="100%" height="500" 
+                src="https://www.youtube.com/embed/_uQrJ0TkZlc" 
+               frameborder="0" 
+               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+               allowfullscreen>
+            </iframe>
+        </div>
+
+        <div class="lesson-content">
+            <h2>Lesson 1: Python Basics</h2>
+            
+            <div class="lesson-tabs">
+                <button class="tab-btn active" onclick="showTab('overview')">Overview</button>
+                <button class="tab-btn" onclick="showTab('quiz')">Quiz</button>
+                <button class="tab-btn" onclick="showTab('discussion')">Discussion</button>
+            </div>
+
+            <div id="overview" class="tab-content active">
+                <h3>What You'll Learn</h3>
+                <ul>
+                    <li>Python syntax and variables</li>
+                    <li>Data types and operators</li>
+                    <li>Input and output operations</li>
+                    <li>Control flow with if statements</li>
+                </ul>
+
+                <h3>Lesson Objectives</h3>
+                <p>By the end of this lesson, you'll understand Python basics, including how to work with variables, data types, and basic operations. You'll be able to write simple Python programs.</p>
+
+                <button class="btn-primary" onclick="markComplete()">Mark as Complete</button>
+            </div>
+
+            <div id="quiz" class="tab-content">
+                <h3>Quick Quiz: Python Basics</h3>
+                <form id="quizForm">
+                    <div class="quiz-question">
+                        <p>1. Which keyword is used to define a function in Python?</p>
+                        <label><input type="radio" name="q1" value="a"> function</label>
+                        <label><input type="radio" name="q1" value="b"> def</label>
+                        <label><input type="radio" name="q1" value="c"> func</label>
+                    </div>
+
+                    <div class="quiz-question">
+                        <p>2. What is the correct way to create a list in Python?</p>
+                        <label><input type="radio" name="q2" value="a"> my_list = (1, 2, 3)</label>
+                        <label><input type="radio" name="q2" value="b"> my_list = {1, 2, 3}</label>
+                        <label><input type="radio" name="q2" value="c"> my_list = [1, 2, 3]</label>
+                    </div>
+
+                    <div class="quiz-question">
+                        <p>3. Which symbol is used for comments in Python?</p>
+                        <label><input type="radio" name="q3" value="a"> //</label>
+                        <label><input type="radio" name="q3" value="b"> #</label>
+                        <label><input type="radio" name="q3" value="c"> /* */</label>
+                    </div>
+
+                    <button type="button" class="btn-primary" onclick="submitQuiz()">Submit Quiz</button>
+                </form>
+                <div id="quizResult"></div>
+            </div>
+
+            <div id="discussion" class="tab-content">
+                <h3>Discussion Forum</h3>
+                <div class="discussion-post">
+                    <strong>Student Question:</strong>
+                    <p>What's the difference between a list and a tuple?</p>
+                    <em>- Posted by Sarah on March 7, 2026</em>
+                </div>
+                
+                <div class="discussion-reply">
+                    <strong>Answer:</strong>
+                    <p>Lists are mutable (can be changed) while tuples are immutable (cannot be changed after creation). Lists use square brackets [], tuples use parentheses ().</p>
+                    <em>- Posted by Instructor on March 7, 2026</em>
+                </div>
+
+                <textarea placeholder="Add your comment or question..." rows="4" style="width: 100%; margin-top: 20px;"></textarea>
+                <button class="btn-primary" style="margin-top: 10px;" onclick="alert('Comment posted!')">Post Comment</button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 My LMS Platform. All rights reserved.</p>
+</footer>
+
+<script src="../js/script.js"></script>
+</body>
+</html>
